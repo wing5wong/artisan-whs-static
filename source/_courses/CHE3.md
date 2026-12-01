@@ -12,7 +12,6 @@ course_level: NCEA 3
 assessment_type: Achievement Standard
 standards:
   - "91388"
-  - "91389"
   - "91390"
   - "91391"
   - "91392"

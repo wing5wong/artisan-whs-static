@@ -15,8 +15,8 @@ leads_to:
   - PHY2
   - SCI2
 standards:
-  - "92021"
-  - "92022"
+  - "92023"
+  - "92045"
   - "92047"
   - "92020"
 endorsement: Yes

@@ -15,9 +15,9 @@ leads_to:
   - CHE2
   - PHY2
 standards:
-  - "92020"
-  - "92021"
   - "92022"
+  - "92023"
+  - "92045"
   - "92047"
 invitation_only: Yes
 endorsement: Yes

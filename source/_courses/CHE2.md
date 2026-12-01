@@ -14,7 +14,6 @@ assessment_type: Achievement Standard
 leads_to:
   - CHE3
 standards:
-  - "91163"
   - "91164"
   - "91165"
   - "91166"

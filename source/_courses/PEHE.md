@@ -25,7 +25,7 @@ Students will cover the following areas:
 * Physical Education - Invasion Games, Net-based sports, Gymnastics, Kayaking, Conditioning and Striking/Fielding
 * Health - Nutrition, interpersonal skills, personal well-being, dealing with change and alcohol/smoking.
 
-Students will have 3 periods of practical Physical Education, 1 period of Health.
+Students will have 5 periods of practical Physical Education, 2 periods of Health over 2 weeks.
 
 **Assessment:**
 

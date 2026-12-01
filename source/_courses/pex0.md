@@ -4,15 +4,24 @@ name: Physical Education & Health - Extension
 code: PEX0
 subject_area: P.E/Health
 date: 2025-08-02T23:07:20.684Z
+entry_requirements: Satisfactory completion of PEHE course.
 year: "10"
-type: Compulsory
-course_duration: 26 Weeks
+type: Subject Choice
+course_duration: Full Year
 course_level: Year 10
 leads_to:
   - PED1
 standards: []
 invitation_only: true
 ---
-An extension of the PEH0 course which provides students opportunities to extend their leadership ability and physical skills in a variety of settings. Students are specially selected for this course based on their higher skill level, leadership potential and positive attitude towards sport and physical activity.
+**Purpose:**
 
-Students have 2 PE classes and 2 Health classes per week.
+To provide the opportunity for participation and enjoyment in a wide range of physical activities with a focus on Health. These will assist the physical, intellectual and social development of students and aim to foster a continuing involvement in physical activity.
+
+**Content:**
+
+Students are given the opportunity to develop core movement skills and understanding of attacking and defensive strategies through a variety of modified games, activities and sports. During Health lessons, students will enhance their knowledge of relationships, nutrition, drug/alcohol issues and decision making.
+
+Students are specially selected for this course based on their higher skill level, leadership potential and positive attitude towards sport and physical activity.
+
+Students have 5 PE classes and 2 Health classes per week over 2 weeks.

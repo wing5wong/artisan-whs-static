@@ -15,7 +15,7 @@ leads_to:
 standards:
   - "91920"
   - "92020"
-  - "92021"
+  - "91921"
   - "92045"
 invitation_only: Yes
 endorsement: Yes

@@ -21,7 +21,7 @@ vocational_pathways:
 ---
 **Staff - Who are we?**
 
-A motivated, supportive and enthusiastic department made up of 11 full time staff and 4 part-time staff.
+A motivated, supportive and enthusiastic department made up of 11 full time staff and 2 part-time staff.
 
 A good blend of youth and experience with diverse teaching skills and backgrounds who are able to form positive relationships with both students and staff
 
