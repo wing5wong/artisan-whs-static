@@ -3,7 +3,7 @@ title: MAT0
 name: Mathematics General
 code: MAT0
 subject_area: Mathematics (General)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:08:00+13:00
 entry_requirements: Satisfactory completion a Year 9 Mathematics course.
 year: "10"
 type: Compulsory
