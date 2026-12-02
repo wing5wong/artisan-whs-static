@@ -3,7 +3,7 @@ title: SCEE
 name: Science Extension
 code: SCEE
 subject_area: Science (Extension)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-02T15:57:00+13:00
 year: "9"
 type: Compulsory
 course_duration: 26 Weeks

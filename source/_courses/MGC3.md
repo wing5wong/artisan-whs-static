@@ -3,7 +3,7 @@ title: MGC3
 name: Geometry & Calculus
 code: MGC3
 subject_area: Geometry & Calculus
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:05:00+13:00
 entry_requirements: Algebra and Calculus School examination and HOF/TIC approval.
 year: "13"
 type: Subject Choice

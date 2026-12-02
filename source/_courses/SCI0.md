@@ -3,7 +3,7 @@ title: SCI0
 name: Science Introductory
 code: SCI0
 subject_area: Science (Introductory)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-02T15:56:00+13:00
 entry_requirements: Successful completion of SCIE course.
 year: "10"
 type: Compulsory
@@ -20,10 +20,11 @@ To broaden students' understanding of Science and how humans use it to explain n
 **Content:**
 
 A practical based course that builds on and complements the concepts and skill learned in Year 9 Science via these themes: Chemical reactions - acids + bases - Space Survival - Waves - Sport + Medicine - Food + digestion - Earth Sciences, Forces.
-- Scientific Learning & Foundations
-- Fluids & Wave Properties
-- Foundations of Chemical Bonding
-- Biological Regulation
-- Genetics & Inheritance
-- Water & Ecosystems
-- Earth Dynamics
+
+* Scientific Learning & Foundations
+* Fluids & Wave Properties
+* Foundations of Chemical Bonding
+* Biological Regulation
+* Genetics & Inheritance
+* Water & Ecosystems
+* Earth Dynamics
