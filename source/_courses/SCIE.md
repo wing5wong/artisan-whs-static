@@ -20,13 +20,13 @@ To develop skills that enable students to generate and test ideas, observe, inve
 
 A hands-on course that encourages students to investigate and learn about the nature of Science through the following themes:
 
-* Skills in Science
-* Particles and the Atom
-* Planet Earth
-* Waves (Energy, Light and Sound)
-* Sustainability
-* Separating materials
-* Plants and communities
+* Scientific Learning & Foundations
+* Forces & Electrical Interactions
+* Health & Defence
+* Cellular Biology
+* Atoms & Periodic Patterns
+* Chemical Identification
+* Ecosystems & Space Observation
 
 Students may also be given chances to participate in the following:
 

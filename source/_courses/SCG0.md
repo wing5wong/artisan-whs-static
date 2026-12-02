@@ -21,12 +21,13 @@ To broaden students' understanding of Science and how humans use it to explain n
 **Content:**
 
 A practical based course that builds on and complements the concepts and skill learned in Year 9 Science via these themes:
-- Chemistry in Action
-- Electricity
-- Plants
-- Forces
-- Animals
-- Earth Science
+- Scientific Skills & Inquiry
+- Motion, Forces & Waves
+- Chemical Bonding & Reactions
+- Physiology & Homeostasis
+- Genetics & Diversity
+- Water & Ecosystems
+- Earth Systems & Geology
 
 **Assessment:**
 

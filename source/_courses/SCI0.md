@@ -19,4 +19,4 @@ To broaden students' understanding of Science and how humans use it to explain n
 
 **Content:**
 
-A practical based course that builds on and complements the concepts and skill learned in Year 9 Science via these themes: Chemical reactions - acids + bases - Space Survival - Electricity + magnetism - Sport + Medicine - Food + digestion - Earth Sciences, Forces.
+A practical based course that builds on and complements the concepts and skill learned in Year 9 Science via these themes: Chemical reactions - acids + bases - Space Survival - Waves - Sport + Medicine - Food + digestion - Earth Sciences, Forces.
