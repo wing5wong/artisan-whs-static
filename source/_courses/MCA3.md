@@ -12,11 +12,9 @@ course_level: NCEA 3
 assessment_type: Achievment Standard and Cambridge as examination
 standards:
   - "91573"
-  - "91575"
   - "91577"
   - "91578"
   - "91579"
-  - "91587"
 course_fees: Students need a Graphics calculator for this course.
 ue_approved: true
 endorsement: Yes

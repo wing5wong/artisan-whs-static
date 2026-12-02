@@ -14,7 +14,6 @@ assessment_type: Achievement Standard
 standards:
   - "91574"
   - "91575"
-  - "91576"
   - "91577"
   - "91587"
 notes: " 1. Students need a graphics calculator for this course. 2. Students

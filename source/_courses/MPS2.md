@@ -18,7 +18,6 @@ standards:
   - "91260"
   - "91264"
   - "91265"
-  - "91266"
   - "91267"
   - "91268"
 notes: Students taking this course need a reasonable standard of literacy. Much

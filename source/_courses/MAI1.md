@@ -18,5 +18,6 @@ standards:
   - "91946"
   - "32406"
 course_fees: null
+endorsement: YES
 ---
 To provide a balanced Mathematics programme to students for whom a formal academic programme is not suited. This course is completely internally assessed. Topics covered; Number, Statistics, Probability, Measurement, Practical applications of algebra, and graphs. NCEA Numeracy Standard will be offered.

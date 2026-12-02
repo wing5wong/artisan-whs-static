@@ -18,7 +18,6 @@ leads_to:
 standards:
   - "91944"
   - "91945"
-  - "91946"
   - "91947"
 notes: "1. This course is provided for students with a strong understanding of
   Mathematics. "

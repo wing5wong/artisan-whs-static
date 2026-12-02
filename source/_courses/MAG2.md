@@ -19,9 +19,9 @@ standards:
   - "91256"
   - "91259"
   - "91260"
-  - "91264"
-  - "91265"
+  - "91267"
   - "91268"
+endorsement: Yes
 ---
-To provide a Mathematics programme that will develop in students, the skills, concepts, understandings, and attitudes, which will enable them to cope confidently with the mathematics of everyday life. This course provides a continuing Mathematics programme appropriate for students who undertook a Level 1 Mathematics course. The following topics are studied: Number, Measurement, Space and Shape, Geometry, Graphs, Algebra, Statistics and Probability. This course is completely internally assessed.
+To provide a Mathematics programme that will develop in students, the skills, concepts, understandings, and attitudes, which will enable them to cope confidently with the mathematics of everyday life. This course provides a continuing Mathematics programme appropriate for students who undertook a Level 1 Mathematics course. The following topics are studied: Number, Measurement, Space and Shape, Geometry, Graphs, Algebra, Statistics and Probability.
 This course cannot be taken with MPS2.

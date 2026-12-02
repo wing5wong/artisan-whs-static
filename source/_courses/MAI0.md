@@ -9,6 +9,8 @@ year: "10"
 type: Compulsory
 course_duration: Full Year
 course_level: Year 10
+standards:
+  - "32406"
 leads_to:
   - MAI1
 ---
@@ -18,7 +20,7 @@ To increase students' understanding of Mathematics and build their confidence in
 
 **Content:**
 
-The course will continue to develop the students' knowledge of Number, Measurement, Algebra, Probability, Statistics and Geometry. Trigonometry may be introduced. NCEA Level 1 Numeracy Standard may be offered to students who are ready for assessment.
+The course will continue to develop the students' knowledge of Number, Measurement, Algebra, Probability, Statistics and Geometry. Trigonometry may be introduced. NCEA Level 1 Numeracy Standard will be offered.
 
 
 **Assessment:**
