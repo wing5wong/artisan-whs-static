@@ -3,7 +3,7 @@ title: MATE
 name: Mathematics General
 code: MATE
 subject_area: Mathematics (General)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:07:00+13:00
 year: "9"
 type: Compulsory
 course_duration: Full Year
