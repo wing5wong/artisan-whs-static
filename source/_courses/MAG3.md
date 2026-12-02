@@ -3,7 +3,7 @@ title: MAG3
 name: Mathematics General
 code: MAG3
 subject_area: Mathematics (General)
-date: 2026-12-03T10:09:00+13:00
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: 10 Achievement Standard credits from a Level 2 Mathematics
   course otherwise HOF/TIC approval required.
 year: "13"

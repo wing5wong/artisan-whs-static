@@ -3,7 +3,7 @@ title: MCS2
 name: Statistics Extension & Cambridge
 code: MCS2
 subject_area: Statistics Extension & Cambridge
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: 20 credits from MTA1 and HOF/TIC approval
 year: "12"
 type: Subject Choice

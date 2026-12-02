@@ -4,7 +4,7 @@ maori_title: MCA2/MCS2
 name: "Cambridge Extended Mathematics "
 code: MCA1S
 subject_area: Cambridge Extended Mathematics
-date: 2026-12-03T08:14:00+13:00
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: Subject teacher recommendation
 year: "11"
 type: Subject Choice

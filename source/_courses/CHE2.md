@@ -3,7 +3,7 @@ title: CHE2
 name: Chemistry
 code: CHE2
 subject_area: Chemistry
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: 14 credits (including  AS90940 and AS90944 from SCG1 or
   SCE1, AS91027 MAG1/MAE1 strongly recommended and HOF/TIC approval.
 year: "12"

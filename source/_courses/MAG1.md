@@ -3,7 +3,7 @@ title: MAG1
 name: Mathematics General
 code: MAG1
 subject_area: Mathematics (General)
-date: 2026-12-03T10:08:00+13:00
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: 45%+ in School examination or HOF/TIC approval.
 year: "11"
 type: Compulsory

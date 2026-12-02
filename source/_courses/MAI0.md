@@ -3,7 +3,7 @@ title: MAI0
 name: Mathematics Introductory
 code: MAI0
 subject_area: Mathematics (Introductory)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: Satisfactory completion of a Year 9 Mathematics course.
 year: "10"
 type: Compulsory

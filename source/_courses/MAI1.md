@@ -3,7 +3,7 @@ title: MAI1
 name: Mathematics Introductory
 code: MAI1
 subject_area: Mathematics (Introductory)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 year: "11"
 type: Compulsory
 course_duration: Full Year

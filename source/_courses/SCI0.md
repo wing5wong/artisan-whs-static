@@ -3,7 +3,7 @@ title: SCI0
 name: Science Introductory
 code: SCI0
 subject_area: Science (Introductory)
-date: 2026-12-02T15:56:00+13:00
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: Successful completion of SCIE course.
 year: "10"
 type: Compulsory

@@ -3,7 +3,7 @@ title: MCA3
 name: Calculus & Algebra Extension
 code: MCA3
 subject_area: Calculus & Algebra Extension
-date: 2026-12-03T10:04:00+13:00
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: Students need to have taken the MCA2 course in Year 12.
 year: "13"
 type: Subject Choice

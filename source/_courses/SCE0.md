@@ -3,7 +3,7 @@ title: SCE0
 name: Science Extension
 code: SCE0
 subject_area: Science (Extension)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 year: '10'
 type: Compulsory
 course_duration: 26 Weeks

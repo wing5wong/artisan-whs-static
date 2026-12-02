@@ -3,7 +3,7 @@ title: BIO3
 name: Biology
 code: BIO3
 subject_area: Biology
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: 12 credits in BIO2 and HOF/TIC approval.
 year: "13"
 type: Subject Choice

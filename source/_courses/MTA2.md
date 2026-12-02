@@ -3,7 +3,7 @@ title: MTA2
 name: Trigonometry and Algebra
 code: MTA2
 subject_area: Trigonometry and Algebra
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 entry_requirements: Level One Numeracy or HOF/TIC approval.
 year: "12"
 type: Subject Choice

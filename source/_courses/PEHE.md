@@ -3,7 +3,7 @@ title: PEHE
 name: Physical Education & Health
 code: PEHE
 subject_area: P.E/Health
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-03T10:56:48+13:00
 year: "9"
 type: Compulsory
 course_duration: Full Year

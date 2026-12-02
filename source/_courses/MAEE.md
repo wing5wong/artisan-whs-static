@@ -3,7 +3,7 @@ title: MAEE
 name: Mathematics Extension
 code: MAEE
 subject_area: Mathematics (Extension)
-date: 2026-12-03T10:05:00+13:00
+date: 2026-12-03T10:56:48+13:00
 year: "9"
 type: Compulsory
 course_duration: Full Year
