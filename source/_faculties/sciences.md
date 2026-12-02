@@ -1,7 +1,7 @@
 ---
 title: Sciences
 maori_title: Putaiao
-date: 2020-06-01T09:20:54.758Z
+date: 2026-12-02T13:32:00+13:00
 is_teaching_faculty: true
 tags:
   - About WHS
@@ -31,11 +31,11 @@ The Junior programme of study is aimed at appreciating the scientific method and
 
 ***Level 1 Science Introductory***
 
-Level One Introductory Science is a generalised course covering a range of studies in the major science disciplines of Chemistry, Physics and Biology. Chemistry studies are focused around the reactions of neutralisation, combustion and precipitation and how these affect the environments encountered by the students. Physics studies the role of forces and their effects on objects relating to motion. The Biology component studies how microbes interact with humans and the environment. The course is entirely internally assessed.
+Level One Introductory Science is a generalised course covering a range of studies in the major science disciplines of Chemistry, Physics and Biology. Chemistry studies are focused around the reactions of neutralisation, combustion and precipitation and how these affect the environments encountered by the students. Physics studies the role of forces and their effects on objects relating to motion and thermal energy conservation aspects. The Biology component studies how microbes interact with humans and the environment. The course is entirely internally assessed.
 
 ***Level 1 Science Extension and Science General***
 
-Level One Science is a generalised course covering a range of studies in the major science disciplines of Chemistry, Physics and Biology. Chemistry studies are focused aroung the reactions of neutralisation, combustion and precipitation and how these affect the environments encountered by the students. Physics studies the role and transmission of energy and relates this to real-life situations. The Biology component studies variation in living things and relates this to genetics. The whole course is designed to give a flavour of each of the disciplines and help to guide students into specialist subjects in Year 12.
+Level One Science is a generalised course covering a range of studies in the major science disciplines of Chemistry, Physics and Biology. Chemistry studies are focused aroung the reactions of neutralisation, combustion and precipitation and how these affect the environments encountered by the students. Physics studies the role and transmission of energy and relates this to real-life situations and aspects of motion. The Biology component studies variation in living things and relates this to genetics. The whole course is designed to give a flavour of each of the disciplines and help to guide students into specialist subjects in Year 12.
 
 ***Biology*** 
 
@@ -48,7 +48,3 @@ Chemistry is the study of matter and how it can undergo change. Chemists form an
 ***Physics***
 
 Physics seeks to understand nature at its most fundamental level. Physicists, and students studying physics, attempt to discover and apply the general laws that govern force and motion, matter and energy, space and time. Armed with such knowledge, students will be able to see phenomena around them in a new light and be able to make predictions and, ultimately, envisage new developments and applications for the laws they understand if they choose to continue on this journey in higher education.
-
-***SCI2 - General Science Level 2***
-
-T﻿his course provides an alternative route to stay in touch with all three disciplines of Science at a slower pace than the dedicated classes. The Biology, Chemistry and Physics modules will all be assessed internally and will mostly be practical or portfolio based in nature. This course will benefit those students not suited to external examinations but who are still interested in careers that may involve Science.
