@@ -10,6 +10,7 @@ year: "11"
 type: Subject Choice
 course_duration: Full Year
 course_level: NCEA 1
+assessment_type: Achievement Standard and Cambridge as Examination
 leads_to:
   - MCA2
   - MCS2

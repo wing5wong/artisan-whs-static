@@ -9,7 +9,7 @@ year: "12"
 type: Subject Choice
 course_duration: Full Year
 course_level: NCEA 2
-assessment_type: Achievment Standard and Cambridge AS examination
+assessment_type: Achievement Standard and Cambridge as Examination
 leads_to:
   - MCA3
   - MPS3
