@@ -3,10 +3,10 @@ title: DTGE
 name: Digital Technologies General
 code: DTGE
 subject_area: Digital Technologies
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-04T11:43:00+13:00
 year: "9"
 type: Compulsory
-course_duration: "1 Term"
+course_duration: 1 Term
 course_level: Year 9
 leads_to:
   - DTG0
