@@ -3,7 +3,7 @@ title: DTM3
 name: Digital Technologies Media
 code: DTM3
 subject_area: Digital Technologies Media
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-04T12:01:00+13:00
 entry_requirements: Open entry for Year 13 students, subject to HOF approval.
 year: "13"
 type: Subject Choice
