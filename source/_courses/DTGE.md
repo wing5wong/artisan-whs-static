@@ -6,7 +6,7 @@ subject_area: Digital Technologies
 date: 2025-08-02T23:07:20.684Z
 year: "9"
 type: Compulsory
-course_duration: 13 Weeks
+course_duration: "1 Term"
 course_level: Year 9
 leads_to:
   - DTG0
@@ -15,4 +15,4 @@ Digital Technologies brings students up-to-date with essential computer-skills, 
 
 
 
-Digital Technologies encompasses all areas of the digital field. This includes Computer Essentials such as the Google apps, which are important for all career paths in the modern age. To foster creativity we have Digital Media, which involves visual design through computer illustration and video editing, using software from Adobe. Computer Science teaches problem solving and logical thinking skills through programming, which can then be applied to all areas of life. Finally, Digital Citizenship teaches students how to use technology responsibly, benefitting both their own hauora and the hauora of those they interact with.
+Digital Technologies encompasses all areas of the digital field, including essential skills which are important for all career paths in the modern age. Students will complete project-based work using computational thinking, programming, and media design.

@@ -11,8 +11,9 @@ course_duration: Full Year
 course_level: NCEA 3
 assessment_type: Achievement Standard
 standards:
-  - "91608"
+  - "91907"
   - "91901"
+  - "91902"
   - "91903"
   - "91909"
 ue_approved: true

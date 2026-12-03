@@ -14,4 +14,4 @@ leads_to: ""
 
 
 
- Digital Technologies encompasses all areas of the digital field. This includes Computer Essentials such as the Microsoft Office suite, which are important for all career paths in the modern age. To foster creativity we have Digital Media, which involves visual design through photo manipulation and animation, using software from Adobe. Computer Science teaches problem solving and logical thinking skills through programming, which can then be applied to all areas of life. Finally, Digital Citizenship teaches students how to use technology responsibly, benefitting both their own hauora and the hauora of those they interact with.
+Digital Technologies encompasses all areas of the digital field, including essential skills which are important for all career paths in the modern age. Students will complete project-based work using computational thinking, programming, and media design.

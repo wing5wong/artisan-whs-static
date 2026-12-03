@@ -13,10 +13,10 @@ assessment_type: Achievement Standard
 leads_to:
   - DTM3
 standards:
-  - "29777"
-  - "91356"
+  - "91892"
   - "91891"
   - "91893"
+  - "91897"
   - "91899"
   - "29773"
 endorsement: Yes
