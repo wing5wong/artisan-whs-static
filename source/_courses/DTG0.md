@@ -5,8 +5,8 @@ code: DTG0
 subject_area: Digital Technologies
 date: 2025-08-02T23:07:20.684Z
 year: "10"
-type: Compulsory
-course_duration: 13 Weeks
+type: Optional
+course_duration: 2 Terms
 course_level: Year 10
 leads_to: ""
 ---
