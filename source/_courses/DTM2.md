@@ -3,7 +3,7 @@ title: DTM2
 name: Digital Technologies Media
 code: DTM2
 subject_area: Digital Technologies Media
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-04T11:49:00+13:00
 entry_requirements: Open entry to Year 12 students, subject to HOF approval.
 year: "12"
 type: Subject Choice
