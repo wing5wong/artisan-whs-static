@@ -1,7 +1,7 @@
 ---
 title: Digital Technology
 maori_title: Hangarua Matihiko
-date: 2020-06-01T09:11:33.756Z
+date: 2026-12-04T11:42:00+13:00
 is_teaching_faculty: true
 tags:
   - About WHS
@@ -18,20 +18,12 @@ vocational_pathways:
   - construction
   - manufacturing
 ---
-Welcome to the Digital Technologies Department. Our facilities include 5 fully functioning computer labs, high speed fibre internet and over 120 networked computers. We also have other various networked pods around the school for student use.
+Welcome to the Digital Technologies Department. Our facilities include 4 dedicated computer labs, loaded with professional software used in the industry such as the Microsoft Office and Adobe Creative Cloud suites.
 
+We are constantly updating our courses to keep up with emerging technologies, including artificial intelligence. Each student has access to their own school Google, Office 365, and Adobe accounts which can be used to access software from home. 
 
+As a department we offer a wide variety of achievement standards, from NCEA Level 1 to Level 3. Programmes of study include media design, game development, computer programming, the Adobe Creative Cloud suite.
 
-We are constantly updating the Whanganui High School network to include the best fibre-optic backbone and virtual servers. Each student has access to their own school Google and Office 365 accounts. This enables them to also work from home. As of 2015 all teaching staff at Whanganui High School staff have their own laptops that connect to the network enhancing the learning of students.
+We also offer all of our year 9 students a compulsory programme where a student is provided opportunities to gain life skills in computer use.
 
-
-
-As a department we offer a wide variety of achievement and unit standards. These range from Level 1 to Level 3. Programmes of study range from computer programming to using the Adobe Creative Cloud suite.
-
-
-
-We also offer all of our year 9 and year 10 students a compulsory programme where a student is provided opportunities to gain life skills in computer use.  We also teach and encourage good Digital Citizenship school wide.
-
-
-
-We support development of our students by enabling them to create digital outcomes by using a vast array of computational thinking.
+We support the development of our students by enabling them to create digital outcomes set in real-world contexts, using a vast array of computational thinking.
