@@ -3,7 +3,7 @@ title: DTG0
 name: Digital Technologies General
 code: DTG0
 subject_area: Digital Technologies
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-04T11:55:00+13:00
 year: "10"
 type: Optional
 course_duration: 2 Terms
