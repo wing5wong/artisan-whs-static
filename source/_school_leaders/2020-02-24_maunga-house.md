@@ -1,6 +1,6 @@
 ---
 title: Maunga
 category: Heads of House
-image: https://res.cloudinary.com/whanganuihigh/image/upload/v1765142874/Mitchell_Cosford_and_Lydia_Lamdocx_fbs98w.png
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796597166/heads_of_Maunga_mopucv.jpg
 ---
-Mitchell Cosford and Lydia Lam
+Ruth Blakelock and Jeila Katene-Fata
