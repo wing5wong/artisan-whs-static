@@ -1,6 +1,6 @@
 ---
 title: Deputy Head Girl & Boy
 category: Deputy Heads of School
-image: https://res.cloudinary.com/whanganuihigh/image/upload/v1765136709/Ethan_and_Isla_kcidlm.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796597107/Deputy_Head_boy_n_girl_vqadp9.jpg
 ---
-Ethan Clark & Isla Jones
+Owen Murphy and Annabelle Brown
