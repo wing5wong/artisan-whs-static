@@ -1,6 +1,6 @@
 ---
 title: Whenua
 category: Heads of House
-image: https://res.cloudinary.com/whanganuihigh/image/upload/v1765143458/Nicky_Maxim_and_Ella_Campbell_z7rztt.png
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796597167/Heads_of_Whenua_p0dgmh.jpg
 ---
-Nicky Maxim and Ella Campbell
+Lucy Morgan and Francesca Cotter
