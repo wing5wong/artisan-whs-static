@@ -1,6 +1,6 @@
 ---
 title: Moana
 category: Heads of House
-image: https://res.cloudinary.com/whanganuihigh/image/upload/v1765143033/Achilles_Paikea_and_Jonathan_Pellow_u60gcb.png
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796597243/prefects/Heads_of_Moana.jpg
 ---
-Achilles Paikea and Jonathan Pellow
+Dulcie Paikea and Becky Roy
