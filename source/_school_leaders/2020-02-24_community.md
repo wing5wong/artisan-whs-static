@@ -1,6 +1,6 @@
 ---
 title: Community
 category: Prefects
-image: https://res.cloudinary.com/whanganuihigh/image/upload/v1765138279/Xavier_Booth_and_Olivia_Wilson_g5oq6h.png
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796597165/Heads_of_Community_lr1ocv.jpg
 ---
-Xavier Booth and Olivia Wilson
+Hunter Standen and Aria Hill
