@@ -1,7 +1,5 @@
 ---
-title: 'Jack Fawthorpe & Callista Booth-Richards '
+title: Grace Eastabrook and Sophia Jansa
 category: Head of Academia
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582498327/prefects/2020%20Prefect%20Photos/3.Heads-of-Academia---Jack-Fawthorpe-and-Callista-Booth-Richards.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606229/Heads_of_Academia_nlztgd.jpg
 ---
-
