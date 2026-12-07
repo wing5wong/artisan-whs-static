@@ -1,7 +1,5 @@
 ---
-title: 'Liam Johnson & Abby Squire '
+title: Romin Hawley and Ella Simpson
 category: Head of Culture
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582498329/prefects/2020%20Prefect%20Photos/5.Heads-of-Culture---Liam-Johnson-and-Abby-Squire-_2.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606230/Heads_of_Culture_qvlzux.jpg
 ---
-
