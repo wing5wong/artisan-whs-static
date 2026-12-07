@@ -1,7 +1,7 @@
 ---
 title: English
 maori_title: Reo Ingarihi
-date: 2020-05-31T21:43:06.988Z
+date: 2026-12-07T21:43:06.988Z
 is_teaching_faculty: true
 tags:
   - About WHS
@@ -40,7 +40,7 @@ English is the study, use, and enjoyment of the English language and its literat
 
 
 
-The New Zealand English curriculum is organised into 3 key strands of the: Speaking and Listening; Reading and Writing; Viewing and Presenting  
+  
 
 
 
