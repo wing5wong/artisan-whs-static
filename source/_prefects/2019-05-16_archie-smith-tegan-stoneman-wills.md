@@ -1,7 +1,5 @@
 ---
-title: ' Jayden Grant & Phoebe Brown'
+title: Dulcie Paikea and Becky Roy
 category: Head of Moana House
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582499731/prefects/2020%20Prefect%20Photos/10.Heads-of-Moana---Jayden-Grant-and-Phoebe-Brown-_1.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606498/Heads_of_Moana_2_thsly9.jpg
 ---
-
