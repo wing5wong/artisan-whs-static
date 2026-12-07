@@ -13,12 +13,10 @@ leads_to:
 ---
 **Purpose:**
 
-* To explore, understand, use and respond to oral, written and visual language effectively.
-* To develop critical thinking and literacy skills.
-
+Years 9–10 is structured into two strands: Text Studies and Language Studies. Each element within these strands draws directly from the Years 0–8 strands: within Text Studies, the element of Textual and Critical Analysis deepens the skills developed in Reading; within Language Studies, the element of Crafting Texts builds on Writing, and the element of Oral Communication extends Oral Language.
 **Content:**
 
-These students are working towards Level 4 of the English curriculum. Students learn to use and respond to English language and literature through personal reading, writing, speaking, listening, viewing and presenting. Texts include novels, non-fiction books, poetry, short stories, film and drama. Students will complete part of their work on Google Classroom.
+Students will analyse, interpret, and respond to a wide range of literary and non-fiction texts, exploring themes, structures, and contexts, while studying the features of language to understand how they shape meaning and influence interpretation. Building on this understanding, students will engage in the creation of texts, applying their knowledge of language, structure, and style to purposefully construct meaning and communicate effectively. By connecting the analytical elements of Text Studies with the expressive and constructive elements of Language Studies, teachers deepen students’ understanding of both, fostering a greater appreciation for the power of language and texts in academic and everyday contexts.
 
 **Assessment:**
 
