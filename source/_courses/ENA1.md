@@ -3,7 +3,7 @@ title: ENA1
 name: Advanced English
 code: ENA1
 subject_area: English (Extension)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-08T07:47:00+13:00
 entry_requirements: Teacher recommendation.
 year: "11"
 type: Compulsory

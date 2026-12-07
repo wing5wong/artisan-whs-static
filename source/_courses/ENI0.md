@@ -3,7 +3,7 @@ title: ENI0
 name: English Introductory/Internal
 code: ENI0
 subject_area: English (Introductory/Internal)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-08T07:44:00+13:00
 year: "10"
 type: Compulsory
 course_duration: Full Year
@@ -19,7 +19,9 @@ Years 9–10 is structured into two strands: Text Studies and Language Studies. 
 **Content:**
 
 Students will analyse, interpret, and respond to a wide range of literary and non-fiction texts, exploring themes, structures, and contexts, while studying the features of language to understand how they shape meaning and influence interpretation. Building on this understanding, students will engage in the creation of texts, applying their knowledge of language, structure, and style to purposefully construct meaning and communicate effectively. By connecting the analytical elements of Text Studies with the expressive and constructive elements of Language Studies, teachers deepen students’ understanding of both, fostering a greater appreciation for the power of language and texts in academic and everyday contexts.
-Introductory English offers support to students who enter Year 9 and Year 10 at or below Phase 3 of the curriculum.
+
+
+**Introductory English offers support to students who enter Year 9 and Year 10 at or below Phase 3 of the curriculum.**
 
 **Assessment:**
 
