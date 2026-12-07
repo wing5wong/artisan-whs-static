@@ -1,7 +1,5 @@
 ---
-title: Jacob Brown & Dennihe Edwards
+title: Mikaere Davis and Jade Taurua
 category: Head of Maori
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582498330/prefects/2020%20Prefect%20Photos/8.Heads-of-Maori-and-Pasifika---Jacob-Brown-and-Dennihe-Edwards-_2.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606229/Heads_of_Maori_2_fc9ztl.jpg
 ---
-
