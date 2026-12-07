@@ -1,7 +1,5 @@
 ---
-title: Scott Emerson & Kara Adrole
+title: Owen Murphy and Annabelle Brown
 category: Deputy Head Boy and Girl
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582509041/prefects/2.Deputy-Head-Boy-and-Deputy-Head-Girl---Scott-Emerson-and-Kara-Adrole..............-_1.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606229/Deputy_Head_boy_n_girl_1_tshysq.jpg
 ---
-
