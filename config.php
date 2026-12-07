@@ -344,7 +344,6 @@ return [
             'comments' => false,
             'tags' => [],
         ],
-        'prefects',
         'school_leaders',
         'school_documents',
         'the_record' => [
