@@ -1,6 +1,6 @@
 ---
 title: ENA1
-name: Advanced English
+name: Academic English
 code: ENA1
 subject_area: English (Extension)
 date: 2026-12-08T07:47:00+13:00
