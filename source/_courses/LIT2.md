@@ -3,7 +3,7 @@ title: LIT2
 name: English Literacy
 code: LIT2
 subject_area: English (Introductory/Internal)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-08T23:07:20.684Z
 entry_requirements: Teacher recommendations.
 year: "12"
 type: Compulsory
@@ -20,4 +20,4 @@ standards:
   - "91102"
   - "91104"
 ---
-To provide a balanced English programme to include reading, writing, listening, speaking, and presenting. Students will be given the opportunity to gain some of the 10 literacy credits required for University Entrance.
+This course will be focused on preparing students for the NCEA co-requiste literacy standards us32403 + us32405. Students will be given the opportunity to gain some of the 10 literacy credits required for University Entrance.
