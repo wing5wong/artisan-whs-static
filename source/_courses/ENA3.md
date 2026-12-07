@@ -1,9 +1,9 @@
 ---
 title: ENA3
-name: Advanced English
+name: Academic English
 code: ENA3
 subject_area: English (Extension)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-07T23:07:20.684Z
 entry_requirements: 12 credits ENG2 achieved mainly at Merit or Excellence.
   Students must also have completed Wide Reading Level 2 AS91106. Teacher
   recommendation.
