@@ -83,7 +83,6 @@ To cater for different student abilities, Whanganui High School offers courses o
   | ------- | ------------------ | --------------------- | ------------ |
   | English | Supported Learning | NZ Curriculum Level 4 | ENI0         |
   | English | Middle Band        | NZ Curriculum Level 5 | ENG0         |
-  | English | Extension          | NZ Curriculum Level 6 | ENE0         |
 * ### NCEA Level 1 Courses
 
     NCEA Level 1 courses are assessed at Level 6 of the NZ Curriculum. Courses are either fully internally assessed or a mixture of internal and external assessment.
