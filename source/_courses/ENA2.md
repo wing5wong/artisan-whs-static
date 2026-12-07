@@ -1,9 +1,9 @@
 ---
 title: ENA2
-name: Advanced English
+name: Academic English
 code: ENA2
 subject_area: English (Extension)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-07T23:07:20.684Z
 entry_requirements: 18 credits ENG1/ENA1 mainly at Merit and Excellence and teacher recommendation.
 year: "12"
 type: Compulsory
