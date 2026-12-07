@@ -1,7 +1,5 @@
 ---
-title: Aranga Molijn
+title: Hunter Standen and Aria Hill
 category: Head of Community
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582509277/prefects/4.Head-of-Community...aaaaa........---Aranga-Molijn-_2.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606295/Heads_of_Community_ixg2lx.jpg
 ---
-
