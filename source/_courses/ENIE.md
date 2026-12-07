@@ -3,7 +3,7 @@ title: ENIE
 name: English Introductory/Internal
 code: ENIE
 subject_area: English (Introductory/Internal)
-date: 2025-08-02T23:07:20.684Z
+date: 2026-12-07T22:08:00+13:00
 year: "9"
 type: Compulsory
 course_duration: Full Year
