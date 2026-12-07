@@ -1,7 +1,5 @@
 ---
-title: Jakob Moorhouse & Sophie Andrews
+title: Ashton Winter and Bailey Barnett
 category: Head of Sport
-image: >-
-  https://res.cloudinary.com/whanganuihigh/image/upload/v1582498327/prefects/2020%20Prefect%20Photos/12.Heads-of-Sport---Jakob-Moorhouse-and-Sophie-Andrews-_2.jpg
+image: https://res.cloudinary.com/whanganuihigh/image/upload/v1796606230/Heads_of_Sport_gmzoev.jpg
 ---
-
