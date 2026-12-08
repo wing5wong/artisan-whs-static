@@ -8,10 +8,11 @@ extends: _layouts.policies-and-charter
 ---
 ## School Policies
 
-Our policies are now hosted on [SchoolDocs](https://whanganuihigh.schooldocs.co.nz/).
+Our school works with SchoolDocs to provide a website for maintaining, updating and reviewing our school policies.  All community users can access our SchoolDocs site by entering their email address, which sends them a one-time code.  Google users can also use their Google account to access the site.
 
-* **Username:** whs
-* **Password:** life
+ 
+
+You can create an account and then view our school’s policies by visiting: [policies.schooldocs.co.nz/whanganuihigh](https://policies.schooldocs.co.nz/whanganuihigh/)
 
 ## School Representatives Policy
 
