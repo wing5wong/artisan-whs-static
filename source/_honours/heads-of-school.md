@@ -1,5 +1,5 @@
 ---
-title: Heads of School
+title: 2026 Heads of School
 date: 2026-12-08T10:37:00+13:00
 award: Heads of School
 person1_name: Caleb Loader
